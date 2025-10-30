@@ -1,0 +1,161 @@
+/* EXERCICIO 1 */
+
+/*Inês Reis - 30/10*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #222;
+}
+
+/* EXERCICIO 2 */
+
+header {
+    background-color: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 20px;
+
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+h1::before {
+    content: "✨ ";
+}
+
+h1::after {
+    content: " ✨";
+}
+
+
+/* EXERCICIO 3 */
+
+main section {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 16px;
+    max-width: 900px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+section h2 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+section p:first-of-type::first-letter {
+    font-size: 150%;
+    font-weight: bold;
+    color: #1565c0;
+}
+
+
+/* EXERCICIO 4 */
+
+h1,
+h2 {
+    font-family: 'Verdana', sans-serif;
+}
+
+p {
+    font-family: 'Georgia', serif;
+}
+
+#sobre {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+/* EXERCICIO 5 */
+
+
+.formulario {
+    background-color: #e3f2fd;
+    align-items: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.formulario input[type="text"]:hover,
+.formulario input[type="email"]:hover,
+.formulario textarea:hover {
+    background-color: #1565c0;
+}
+
+.formulario input[type="submit"] {
+    background-color: #1976d2;
+    color: white;
+    text-transform: uppercase;
+}
+
+.formulario input[type="submit"]:hover {
+    background-color: #0d47a1;
+}
+
+/* EXERCICIO 6 */
+
+aside a:link {
+    color: #0d47a1;
+    text-decoration: none;
+}
+
+aside a:visited {
+    color: #9d00ff;
+}
+
+aside a:hover {
+    color: #1565c0;
+}
+
+aside a:active {
+    color: #1e88e5;
+}
+
+aside ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* EXERCICIO 7 */
+
+#video {
+    text-align: center;
+}
+
+video {
+  display: block;
+  width: 80%;
+  margin: 0 auto;
+  border: 1px solid #1976d2;
+  border-radius: 8px;
+  box-shadow: 2px 2px 8px rgba(34,34,34,0.4);
+}
+
+iframe {
+    max-width: 100%;
+    /* height: auto; */
+}
